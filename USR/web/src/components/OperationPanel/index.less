@@ -1,0 +1,193 @@
+.box {
+  width: 432px;
+  height: 314px;
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0px 0px 35px 0px rgba(94, 85, 126, 0.15);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &__content {
+    width: 90%;
+    border: 1px solid rgba(229, 230, 242, 1);
+    border-radius: 4px;
+  }
+
+  .deposit__form {
+    width: 88%;
+    margin: 10px auto 0;
+
+    .usdx {
+      display: flex;
+      height: 46px;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 16px;
+      color: #434976;
+
+      span {
+        display: inline-flex;
+        align-items: center;
+        font-size: 16px;
+        font-weight: 500;
+        color: #434976;
+      }
+
+      label {
+        font-weight: bold;
+      }
+
+      img {
+        width: 20px;
+        margin-right: 5px;
+      }
+    }
+
+    .input {
+      &__text {
+        position: relative;
+      }
+
+      a {
+        position: absolute;
+        height: 100%;
+        display: block;
+        min-width: 50px;
+        // height: 50px;
+        line-height: 48px;
+        text-align: center;
+        right: 10px;
+        top: 0;
+        color: #675CFF;
+        font-size: 16px;
+        font-weight: 400;
+        z-index: 100;
+      }
+
+      input {
+        height: 48px;
+        font-size: 16px;
+        -moz-appearance: textfield;
+        border: 2px solid rgba(229, 230, 242, 1);
+        border-radius: 2px;
+      }
+
+      input::-webkit-outer-spin-button,
+      input::-webkit-inner-spin-button {
+        -webkit-appearance: none;
+      }
+
+      p {
+        font-size: 13px;
+        color: #434976;
+        margin: 4px 0 18px;
+
+        b {
+          font-size: 14px;
+        }
+      }
+    }
+
+    .btn {
+      height: 46px;
+      font-size: 16px;
+      border-radius: 4px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      padding: 0;
+    }
+
+    .btn[disabled] {
+      border: 0;
+      color: #9D9CAC;
+      background: #e8e6ef;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .box {
+    width: 100%;
+    height: auto;
+    padding: 13px 0;
+    margin-bottom: 12px;
+    border-radius: 3px;
+
+    &__content {
+      width: 93%;
+      height: auto;
+    }
+
+    .deposit__form {
+      width: 93%;
+      margin: 0 auto;
+
+      .usdx {
+        height: 44px;
+        font-size: 13px;
+
+        span {
+          font-size: 13px;
+        }
+
+        img {
+          width: 16px;
+        }
+
+        label {
+          font-size: 13px;
+          font-weight: bold;
+        }
+      }
+
+      .input {
+        &__text {
+          position: relative;
+        }
+
+        a {
+          position: absolute;
+          height: 100%;
+          display: block;
+          min-width: 50px;
+          height: 44px;
+          line-height: 44px;
+          text-align: center;
+          right: 10px;
+          top: 0;
+          color: #675CFF;
+          font-size: 18px;
+          font-weight: 500;
+          z-index: 100;
+          font-size: 14px;
+        }
+
+        p {
+          font-size: 10px;
+          margin-bottom: 15px;
+        }
+
+        input {
+          height: 44px;
+          font-size: 13px;
+          border-width: 1px;
+        }
+      }
+
+      .btn {
+        height: 40px;
+        font-size: 14px;
+        margin-bottom: 12px;
+        // border-radius: 2px;
+      }
+    }
+  }
+}
+
+.balance {
+  // color: red !important;
+  font-weight: 400 !important;
+  font-size: 90% !important;
+  margin-right: 6px;
+}

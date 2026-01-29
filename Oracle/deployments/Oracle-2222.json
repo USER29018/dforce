@@ -1,0 +1,12 @@
+{
+  "timeLock": {
+    "contract": "Timelock",
+    "path": "contracts/timelock/",
+    "address": "0x5237d212F9BbC83d91c2cbd810D2b07808d94f08"
+  },
+  "proxyAdmin": {
+    "contract": "ProxyAdmin",
+    "path": "contracts/library/",
+    "address": "0xded0fb0Fd5585140960EAE4d6109d88eceAF1e86"
+  }
+}

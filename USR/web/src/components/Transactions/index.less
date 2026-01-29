@@ -1,0 +1,186 @@
+.transactions {
+  width: 882px;
+  background: rgba(255,255,255,1);
+  box-shadow: 0px 0px 35px 0px rgba(94,85,126,0.15);
+  border-radius: 6px;
+  margin: 18px auto 47px;
+  overflow: hidden;
+
+  h2 {
+    color: #434976;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 16px 0 10px 22px;
+  }
+
+  &__null {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    section {
+      text-align: center;
+    }
+    img {
+      width: 41px;
+      display: block;
+      margin: 0 auto;
+    }
+    span {
+      display: block;
+      margin-top: 6px;
+      color: #6D6B85;
+      font-size: 14px;
+    }
+  }
+
+  &__box {
+    max-height: 246px;
+    overflow-y: scroll;
+    padding-bottom: 5px;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    height: 60px;
+    margin-left: 12px;
+
+    &_left {
+      width: 50px;
+      height: 50px;
+      position: relative;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+
+      &::after {
+        content: "";
+        position: absolute;
+        display: block;
+        height: 26px;
+        bottom: -18px;
+        width: 0;
+        border-left: 1px dashed #B8BBCD;
+      }
+    }
+
+    &_icon {
+      width: 26px;
+    }
+
+    &_icon_loading {
+      animation: icon-loading .8s linear infinite;
+      width: 28px;
+    }
+
+    &_right {
+      // margin-left: 15px;
+
+      p {
+        margin: 0;
+        color: #A4A7BE;
+        font-size: 12px;
+
+        a {
+          color: #675CFF;
+          font-family: Source Han Sans CN;
+          font-size: 12px;
+          font-style: italic;
+          font-weight: 500;
+        }
+      }
+
+      label {
+        color: #252152;
+        font-family: Roboto;
+        font-size: 14px;
+        font-weight: 500;
+      }
+    }
+
+    &:last-child {
+      div {
+        &::after {
+          display: none;
+        }
+      }
+    }
+  }
+
+}
+
+@-webkit-keyframes icon-loading {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes icon-loading {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .transactions {
+    width: 100%;
+    margin: 18px 0 40px;
+    h2 {
+      font-size: 13px;
+      margin: 15px 0 7px 12px;
+    }
+
+    &__box {
+      max-height: 230px;
+      overflow-y: scroll;
+    }
+    &__item {
+      height: 56px;
+      margin: 0;
+
+      &_icon {
+        width: 21px;
+      }
+
+      &_icon_loading {
+        animation: icon-loading .8s linear infinite;
+        width: 21px;
+      }
+
+      &_left {
+        font-size: 10px;
+
+        &::after {
+          content: "";
+          position: absolute;
+          display: block;
+          height: 25px;
+          bottom: -16px;
+          width: 0;
+          border-left: 1px dashed #B8BBCD;
+        }
+      }
+
+      &_right {
+        margin: 0;
+        display: inline-flex;
+        flex-direction: column;
+
+        p {
+          font-size: 10px;
+        }
+        label {
+          font-size: 11px;
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "BTRST",
+  "symbol": "BTRST",
+  "decimals": 18,
+  "description": "Token for ownership and governance of Braintrust, the decentralized talent network.",
+  "website": "https://www.usebraintrust.com/",
+  "twitter": "@usebraintrust",
+  "tokens": {
+    "ethereum": {
+      "address": "0x799ebfABE77a6E34311eeEe9825190B9ECe32824"
+    },
+    "optimism": {
+      "address": "0xEd50aCE88bd42B45cB0F49be15395021E141254e"
+    },
+    "base": {
+      "address": "0xA7d68d155d17cB30e311367c2Ef1E82aB6022b67"
+    },
+    "goerli": {
+      "address": "0x39e09359F5a7396937504Eb2766722e2bf4650e8"
+    },
+    "base-goerli": {
+      "address": "0x99aC4484e8a1dbd6A185380B3A811913Ac884D87"
+    },
+    "sepolia": {
+      "address": "0xE490c7698F2b80789Fe312162d9D0a1Bd8C9beeE"
+    },
+    "base-sepolia": {
+      "address": "0xE490c7698F2b80789Fe312162d9D0a1Bd8C9beeE"
+    }
+  }
+}

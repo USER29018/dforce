@@ -1,0 +1,13 @@
+build
+node_modules
+.DS_Store
+*/.DS_Store
+
+test/test.js
+test/ERC20Token.js
+*.log
+*DFStore_t.sol
+DFEngine_test.js
+local
+.env
+package-lock.json
